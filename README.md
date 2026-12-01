@@ -5,7 +5,8 @@
 
 **Live Browser Tool (No Install · No Signup · 100% Free Unlimited Batch ZIP):**
 - **Main Cleaner:** https://aimetadataremoverfree.com/
-- **Dedicated C2PA Content Credentials Remover:** https://aimetadataremoverfree.com/remove-c2pa-metadata
+- **Remove Stable Diffusion & ComfyUI PNG Metadata:** https://aimetadataremoverfree.com/remove-stable-diffusion-metadata
+- **Remove C2PA Content Credentials:** https://aimetadataremoverfree.com/remove-c2pa-metadata
 - **Technical Architecture:** https://aimetadataremoverfree.com/about
 
 ---
