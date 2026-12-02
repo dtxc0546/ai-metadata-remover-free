@@ -4,10 +4,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg?style=for-the-badge)](LICENSE)
 
 **Live Browser Tool (No Install · No Signup · 100% Free Unlimited Batch ZIP):**
-- **Main Cleaner:** https://aimetadataremoverfree.com/
-- **Remove Stable Diffusion & ComfyUI PNG Metadata:** https://aimetadataremoverfree.com/remove-stable-diffusion-metadata
-- **Remove C2PA Content Credentials:** https://aimetadataremoverfree.com/remove-c2pa-metadata
-- **Technical Architecture:** https://aimetadataremoverfree.com/about
+- **[AI Metadata Remover Free](https://aimetadataremoverfree.com/)** — Strip AI prompts, C2PA, EXIF & GPS locally
+- **[EXIF Remover](https://aimetadataremoverfree.com/exif-remover)** — Lossless EXIF & GPS remover for photos (preserves ICC profiles)
+- **[Remove C2PA Metadata](https://aimetadataremoverfree.com/remove-c2pa-metadata)** — Strip C2PA Content Credentials & JUMBF manifests
+- **[Remove Stable Diffusion Metadata](https://aimetadataremoverfree.com/remove-stable-diffusion-metadata)** — Erase AUTOMATIC1111 prompts & ComfyUI workflows
+- **[How It Works](https://aimetadataremoverfree.com/about)** — Client-side binary parser architecture
 
 ---
 
